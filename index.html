@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EcoWash Professionals — Window Cleaning in Stuart & Jensen Beach, FL</title>
-<meta name="description" content="EcoWash Professionals, LLC. — 5-star interior & exterior window cleaning, gutter cleaning, and pressure cleaning for homes and businesses in Stuart, Jensen Beach & Martin County, FL. Call or text for a free quote.">
+<title>EcoWash Professionals — Window Cleaning &amp; Pressure Washing in Stuart &amp; Jensen Beach, FL</title>
+<meta name="description" content="EcoWash Professionals, LLC. — 5-star interior &amp; exterior window cleaning, gutter cleaning, and full-service pressure washing for homes and businesses in Stuart, Jensen Beach &amp; Martin County, FL. Call or text for a free quote.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -67,6 +67,16 @@
   .card h3{font-size:1.32rem;margin-bottom:9px}
   .card p{color:#56707b;font-size:.99rem}
   .badge-new{display:inline-block;font-family:'Manrope',sans-serif;font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);background:var(--sky);border-radius:30px;padding:3px 9px;vertical-align:middle;margin-left:4px}
+
+  /* Pressure washing is now a full service rather than a small add-on,
+     so it gets a wider card and its own list of surfaces. Spanning two
+     grid columns keeps it visually weightier than the others without
+     needing a separate section. */
+  .card-wide{grid-column:span 2}
+  @media(max-width:760px){.card-wide{grid-column:span 1}}
+  .surface-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .surface-list li{background:var(--sky);border:1px solid rgba(31,122,140,.18);color:#245f6d;border-radius:30px;padding:6px 14px;font-size:.88rem;font-weight:600}
+
   .why .why-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:54px;align-items:center}
   .why ul{list-style:none;margin-top:22px;display:grid;gap:16px}
   .why li{display:flex;gap:14px;align-items:flex-start;font-size:1.05rem;color:#33505b}
@@ -124,7 +134,7 @@
     <div class="eyebrow reveal d1"><span class="pin"></span>Stuart · Jensen Beach · Martin County, FL</div>
     <h1 class="reveal d2">Crystal-clear windows, <em>without lifting a finger.</em></h1>
     <div class="slogan reveal d2">"Squeegee by Luigi"</div>
-    <p class="lead reveal d2">Professional interior &amp; exterior window cleaning, gutter cleaning, and small-to-medium pressure cleaning — for homes and businesses along the Treasure Coast. Streak-free glass, every time.</p>
+    <p class="lead reveal d2">Professional interior &amp; exterior window cleaning, gutter cleaning, and full-service pressure washing — for homes and businesses along the Treasure Coast. Streak-free glass, every time.</p>
     <div class="stars reveal d3">
       <span class="s">★★★★★</span><b>5.0</b><span>· 12 Google reviews</span>
     </div>
@@ -145,7 +155,7 @@
   <div class="wrap">
     <div class="sec-head">
       <span class="tag">What we do</span>
-      <h2>Spotless glass, clear gutters, inside and out</h2>
+      <h2>Spotless glass, clear gutters, clean surfaces</h2>
       <p>Residential and commercial window, gutter, and pressure cleaning done right — careful work, friendly service, no mess left behind.</p>
     </div>
     <div class="cards">
@@ -169,10 +179,19 @@
         <h3>Gutter Cleaning<span class="badge-new">New</span></h3>
         <p>Debris and leaf buildup cleared by hand so rainwater flows the way it's supposed to — protecting your roofline, fascia and landscaping from overflow damage.</p>
       </div>
-      <div class="card">
+      <div class="card card-wide">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M7 8V5a1 1 0 0 1 1-1h2M13 4l4 4M14 8l-7 7-3 1 1-3 7-7zM16 13c1.5 1.5 3 2 4 2M18 17c0 1.5-.5 2.5-2 3"/></svg></div>
-        <h3>Pressure Cleaning<span class="badge-new">New</span></h3>
-        <p>We now offer small-to-medium pressure cleaning jobs — driveways, walkways, patios and entryways washed clean of grime and mildew.</p>
+        <h3>Full-Service Pressure Washing<span class="badge-new">New</span></h3>
+        <p>We now offer full-service pressure washing — from the whole house down to the walkway. Grime, mildew, salt and algae washed away, with the right pressure for each surface.</p>
+        <ul class="surface-list">
+          <li>Home exteriors</li>
+          <li>Roofs</li>
+          <li>Driveways</li>
+          <li>Sidewalks</li>
+          <li>Walkways</li>
+          <li>Patios</li>
+          <li>Entryways</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -244,7 +263,7 @@
     <div class="sec-head">
       <span class="tag">Service area</span>
       <h2>Proudly serving the Treasure Coast</h2>
-      <p>Based in Stuart, FL — cleaning windows and gutters across Martin County and nearby.</p>
+      <p>Based in Stuart, FL — cleaning windows, gutters and exterior surfaces across Martin County and nearby.</p>
     </div>
     <div class="chips">
       <span class="chip">Stuart</span>
@@ -264,7 +283,7 @@
       <div>
         <div class="foot-brand"><span class="drop"></span>EcoWash Professionals, LLC.</div>
         <div class="foot-slogan">"Squeegee by Luigi"</div>
-        <p>Streak-free window, glass &amp; gutter cleaning — plus small-to-medium pressure cleaning — for homes and businesses across Stuart, Jensen Beach and Martin County, Florida.</p>
+        <p>Streak-free window, glass &amp; gutter cleaning — plus full-service pressure washing for homes, roofs, driveways and patios — across Stuart, Jensen Beach and Martin County, Florida.</p>
       </div>
       <div>
         <h4>Contact</h4>
